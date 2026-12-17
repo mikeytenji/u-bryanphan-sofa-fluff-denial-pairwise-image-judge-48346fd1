@@ -58,8 +58,8 @@ import hashlib
 import os
 import sys
 
-BYTE_LIMIT = 1048576
-WANTED_WIDTH = 1024
+BYTE_LIMIT = 1048576  # the gate: at most 1 MiB
+WANTED_WIDTH = 1024   # the gate: exactly 1024 by 1024 pixels
 WANTED_HEIGHT = 1024
 BUNDLED_NAME = "entry.jpg"
 OUTPUT_NAME = "entry.png"
